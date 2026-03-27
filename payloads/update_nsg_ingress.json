@@ -1,0 +1,13 @@
+{
+  "operation": "update_nsg_ingress",
+  "networkSecurityGroupId": "ocid1.networksecuritygroup.oc1..exampleuniqueID",
+  "ingressRule": {
+    "source": "10.0.0.0/24",
+    "sourceType": "CIDR_BLOCK",
+    "protocol": "6",
+    "portMin": 443,
+    "portMax": 443,
+    "description": "Allow HTTPS from subnet",
+    "isStateless": false
+  }
+}

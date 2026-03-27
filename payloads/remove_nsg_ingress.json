@@ -1,0 +1,12 @@
+{
+  "operation": "update_nsg_ingress",
+  "action": "remove",
+  "networkSecurityGroupId": "ocid1.networksecuritygroup.oc1..exampleuniqueID",
+  "matchRule": {
+    "source": "10.0.0.0/24",
+    "sourceType": "CIDR_BLOCK",
+    "protocol": "6",
+    "portMin": 443,
+    "portMax": 443
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "operation": "update_security_list_ingress",
+  "action": "remove",
+  "securityListId": "ocid1.securitylist.oc1..exampleuniqueID",
+  "matchRule": {
+    "source": "192.168.10.0/24",
+    "sourceType": "CIDR_BLOCK",
+    "protocol": "6",
+    "portMin": 22,
+    "portMax": 22
+  }
+}

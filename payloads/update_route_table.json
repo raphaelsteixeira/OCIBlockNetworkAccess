@@ -1,0 +1,12 @@
+{
+  "operation": "update_route_table",
+  "routeTableId": "ocid1.routetable.oc1..exampleuniqueID",
+  "routeRules": [
+    {
+      "destination": "0.0.0.0/0",
+      "destinationType": "CIDR_BLOCK",
+      "networkEntityId": "ocid1.natgateway.oc1..exampleuniqueID",
+      "description": "Default route via NAT"
+    }
+  ]
+}

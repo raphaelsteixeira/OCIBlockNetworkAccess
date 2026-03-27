@@ -1,0 +1,13 @@
+{
+  "operation": "update_security_list_ingress",
+  "securityListId": "ocid1.securitylist.oc1..exampleuniqueID",
+  "ingressRule": {
+    "source": "192.168.10.0/24",
+    "sourceType": "CIDR_BLOCK",
+    "protocol": "6",
+    "portMin": 22,
+    "portMax": 22,
+    "description": "Allow SSH from admin subnet",
+    "isStateless": false
+  }
+}
